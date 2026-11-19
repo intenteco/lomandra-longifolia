@@ -1,0 +1,19 @@
+{
+  "schema": "synth.jobs/v1",
+  "items": [
+    {
+      "id": "lomandra-longifolia-taxon-ttl",
+      "kind": "compile",
+      "source_path": "eco-intent/lomandra-longifolia/ontology/taxon.ttl",
+      "out_q42": "lomandra-longifolia-15c-taxon.q42",
+      "ingest_to_graph": false
+    },
+    {
+      "id": "lomandra-longifolia-index-ttl",
+      "kind": "compile",
+      "source_path": "eco-intent/lomandra-longifolia/ontology/index.ttl",
+      "out_q42": "lomandra-longifolia-15c-index.q42",
+      "ingest_to_graph": false
+    }
+  ]
+}

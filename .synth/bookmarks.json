@@ -1,0 +1,29 @@
+{
+  "schema": "synth.semantic-bookmarks/v1",
+  "items": [
+    {
+      "id": "apni-name-lomandra-longifolia",
+      "url": "https://id.biodiversity.org.au/name/apni/55192",
+      "kind": "page",
+      "title": "APNI Name \u2014 Lomandra longifolia Labill."
+    },
+    {
+      "id": "apni-node-lomandra-longifolia",
+      "url": "https://id.biodiversity.org.au/node/apni/2912141",
+      "kind": "page",
+      "title": "APNI/APC Node \u2014 Lomandra longifolia Labill."
+    },
+    {
+      "id": "gbif-lomandra-longifolia",
+      "url": "https://www.gbif.org/species/2776298",
+      "kind": "page",
+      "title": "GBIF \u2014 Lomandra longifolia Labill."
+    },
+    {
+      "id": "vicflora-lomandra-longifolia",
+      "url": "https://vicflora.rbg.vic.gov.au/flora/taxon/f57d7d34-55d2-406b-ac4f-6b69b22cb0df",
+      "kind": "page",
+      "title": "VicFlora \u2014 Lomandra longifolia Labill."
+    }
+  ]
+}

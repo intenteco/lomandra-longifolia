@@ -1,0 +1,164 @@
+{
+  "schema": "intenteco.species-production-receipt/v1",
+  "work_packet": "WEB-WP-15C",
+  "taxon": "lomandra-longifolia",
+  "producer_cli": "C:\\github\\synth\\target-prod\\debug\\synth.exe",
+  "quality_profile": "production16",
+  "hmc": {
+    "path": "C:\\github\\eco-intent\\lomandra-longifolia\\dist\\lomandra-longifolia.hmc",
+    "bytes": 4323865,
+    "sha256": "6b300df2dc6508ccb5a044f090771293046d13fb81fbfc14cdf9e205ab031120"
+  },
+  "canonical_10d": {
+    "path": "C:\\github\\eco-intent\\lomandra-longifolia\\dist\\lomandra-longifolia.10d",
+    "bytes": 255416,
+    "sha256": "40a87cd0c9a31108d99ca1a20536a01d35d8972fe207e1268aded6999bb63de8",
+    "vertices": 6870,
+    "triangles": 12664
+  },
+  "sidecars": {
+    "taxon_q42": {
+      "bytes": 7447,
+      "sha256": "bab7b4f7be4401ab8a104de091cb10f8f9a6c5add53a9ef863cabe60a7908662"
+    },
+    "index_q42": {
+      "bytes": 3509,
+      "sha256": "bd5286c99ccb00adf1eae745873ea964587951e5a5d857ea3de048c4c1de3c08"
+    },
+    "field_emf": {
+      "bytes": 1776000,
+      "sha256": "7f9b27167eb2504c8687debd7b854583e046382d3a305937ac72a75cb1191698"
+    },
+    "substrate_m64": {
+      "bytes": 16512,
+      "sha256": "0a018f37ef2af9f229e268ce5d52c9d22540d869b785185a1892178b494b7d24"
+    }
+  },
+  "lods": {
+    "lod0": {
+      "bytes": 103824,
+      "sha256": "26f4fd549aa48eabd3d2080023cde98d3b1317b17af4007f59bb3cec01b9c925",
+      "vertices": 4226,
+      "triangles": 7400,
+      "bounds_min": [
+        -0.9624999761581421,
+        -0.7243000268936157,
+        -0.871399998664856
+      ],
+      "bounds_max": [
+        0.890999972820282,
+        0.9093999862670898,
+        0.882099986076355
+      ],
+      "sections": [
+        "QuantizedMesh",
+        "FieldSidecar",
+        "SurfaceReading"
+      ],
+      "file": "lomandra-longifolia-lod0.10d",
+      "distance_band_m": "0-25m",
+      "local_url": "/intenteco/lomandra-longifolia/dist/lods/lomandra-longifolia-lod0.10d",
+      "remote_url": "https://raw.githubusercontent.com/intenteco/lomandra-longifolia/main/dist/lods/lomandra-longifolia-lod0.10d"
+    },
+    "lod1": {
+      "bytes": 29720,
+      "sha256": "e91b0d290a27353af2548e91323ef411b25cf8a03dbae4bf564629e0b4de1131",
+      "vertices": 1220,
+      "triangles": 2064,
+      "bounds_min": [
+        -0.8258450031280518,
+        -0.5637885332107544,
+        -0.7057708501815796
+      ],
+      "bounds_max": [
+        0.6494831442832947,
+        0.7753807902336121,
+        0.671291172504425
+      ],
+      "sections": [
+        "QuantizedMesh",
+        "FieldSidecar",
+        "SurfaceReading"
+      ],
+      "file": "lomandra-longifolia-lod1.10d",
+      "distance_band_m": "25-90m",
+      "local_url": "/intenteco/lomandra-longifolia/dist/lods/lomandra-longifolia-lod1.10d",
+      "remote_url": "https://raw.githubusercontent.com/intenteco/lomandra-longifolia/main/dist/lods/lomandra-longifolia-lod1.10d"
+    },
+    "lod2": {
+      "bytes": 12872,
+      "sha256": "ff5b9a8a1a59c9bb5c1a59c73075d471cb34ac68f9e3c97eb8e5ed7fb537baff",
+      "vertices": 544,
+      "triangles": 832,
+      "bounds_min": [
+        -0.6879615783691406,
+        -0.3975178897380829,
+        -0.5376678109169006
+      ],
+      "bounds_max": [
+        0.47364166378974915,
+        0.656917929649353,
+        0.5075880885124207
+      ],
+      "sections": [
+        "QuantizedMesh",
+        "FieldSidecar",
+        "SurfaceReading"
+      ],
+      "file": "lomandra-longifolia-lod2.10d",
+      "distance_band_m": ">90m",
+      "local_url": "/intenteco/lomandra-longifolia/dist/lods/lomandra-longifolia-lod2.10d",
+      "remote_url": "https://raw.githubusercontent.com/intenteco/lomandra-longifolia/main/dist/lods/lomandra-longifolia-lod2.10d"
+    },
+    "aboveground_lod1": {
+      "bytes": 28340,
+      "sha256": "4bcc5f9c9feddcd8c68f487f28809d6377a265a39dc437e60b8624df7be0330e",
+      "vertices": 1231,
+      "triangles": 1806,
+      "bounds_min": [
+        -0.8258450031280518,
+        -0.20000000298023224,
+        -0.7057708501815796
+      ],
+      "bounds_max": [
+        0.6494831442832947,
+        0.7753807902336121,
+        0.671291172504425
+      ],
+      "sections": [
+        "QuantizedMesh",
+        "FieldSidecar",
+        "SurfaceReading"
+      ],
+      "file": "lomandra-longifolia-aboveground-lod1.10d",
+      "distance_band_m": "25-90m (y >= -0.20m)",
+      "local_url": "/intenteco/lomandra-longifolia/dist/lods/lomandra-longifolia-aboveground-lod1.10d",
+      "remote_url": "https://raw.githubusercontent.com/intenteco/lomandra-longifolia/main/dist/lods/lomandra-longifolia-aboveground-lod1.10d"
+    },
+    "rhizosphere": {
+      "bytes": 20240,
+      "sha256": "30ae7a2bdaab263ef5356f5293e9a45ada1d27b2469ab0c872fef0bf12bbc5be",
+      "vertices": 954,
+      "triangles": 1103,
+      "bounds_min": [
+        -0.6506766080856323,
+        -0.5637885332107544,
+        -0.6366928815841675
+      ],
+      "bounds_max": [
+        0.6494831442832947,
+        0.15000000596046448,
+        0.671291172504425
+      ],
+      "sections": [
+        "QuantizedMesh",
+        "FieldSidecar",
+        "SurfaceReading"
+      ],
+      "file": "lomandra-longifolia-rhizosphere.10d",
+      "distance_band_m": "xray-subterranean (y <= 0.15m)",
+      "local_url": "/intenteco/lomandra-longifolia/dist/lods/lomandra-longifolia-rhizosphere.10d",
+      "remote_url": "https://raw.githubusercontent.com/intenteco/lomandra-longifolia/main/dist/lods/lomandra-longifolia-rhizosphere.10d"
+    }
+  }
+}
